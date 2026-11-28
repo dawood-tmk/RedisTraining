@@ -13,6 +13,10 @@
 
   <ItemGroup>
 	<PackageReference Include="GitHub.Copilot.SDK" Version="1.0.34" />
+	<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.12">
+	  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+	  <PrivateAssets>all</PrivateAssets>
+	</PackageReference>
 	<PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="11.0.0" />
 	<PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
   </ItemGroup>
